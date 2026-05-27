@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TikSave",
+  "description": "A complete full-stack website for downloading TikTok videos effortlessly with a sleek frontend and powerful backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
